@@ -1,20 +1,17 @@
 
 
 /*the container that contains the 3 columns*/
-@media (min-width: 768px) {
 .container{
     display: flex;
     background-color: #E7E8EB;
     border-radius: 20px;
     padding: 20px;
-    flex-direction: column;
+    flex-direction: row;
     gap: 20px;
     align-items: stretch;
 
-    }
 }
 /*each column would have this attribute*/
-
 .container section{
     display: flex;
     flex-wrap: wrap;
@@ -23,8 +20,7 @@
     flex-direction: column;
     gap: 20px;
     font-family: sans-serif;
-    }
-
+}
 /*each cards would have this attributes*/
 .container div{
     display: flex;
@@ -149,5 +145,4 @@ button{
     justify-content: flex-end;
     color: #E7E8EB;
     height: 400px;
-
 }
